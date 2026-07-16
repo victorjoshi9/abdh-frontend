@@ -1,0 +1,8 @@
+{
+  "name": "Remix: NexusCure",
+  "description": "India\u0027s next-generation intelligent Healthcare Technology platform specializing in Hospital Management (HMS), ABDM integration, and AI-powered claims verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
